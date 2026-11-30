@@ -72,7 +72,7 @@ form:
   step3:
     title: Quase lá
     budget: Quanto você pretende investir?
-    budget_opts: [Até R$ 2 mil, R$ 2 mil a R$ 5 mil, R$ 5 mil a R$ 10 mil, Acima de R$ 10 mil, Prefiro conversar]
+    budget_opts: [Até R$ 1 mil, R$ 1 mil a R$ 2 mil, R$ 2 mil a R$ 5 mil, R$ 5 mil a R$ 10 mil, Acima de R$ 10 mil, Prefiro conversar]
     source: Por onde você me conheceu?
     source_opts: [Instagram, Google, YouTube, Indicação, Perguntei para a IA, Não me lembro]
     details: Conte mais sobre o projeto

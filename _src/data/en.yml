@@ -72,7 +72,7 @@ form:
   step3:
     title: Almost there
     budget: How much do you plan to invest?
-    budget_opts: [Up to R$ 2k, R$ 2k to R$ 5k, R$ 5k to R$ 10k, Over R$ 10k, I'd rather talk]
+    budget_opts: [Up to R$ 1k, R$ 1k to R$ 2k, R$ 2k to R$ 5k, R$ 5k to R$ 10k, Over R$ 10k, I'd rather talk]
     source: How did you find me?
     source_opts: [Instagram, Google, YouTube, Referral, I asked an AI, I don't remember]
     details: Tell me more about the project
