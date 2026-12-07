@@ -90,7 +90,9 @@
   <fieldset class="form__step" data-step="3" hidden>
     <legend class="form__title">{{ f.step3.title }}</legend>
     <hr class="divisor">
-    {{ choices(uid, 'investimento', f.step3.budget, f.step3.budget_opts) }}
+    {#- Campo "Quanto você pretende investir?" pausado em dez/2026 (fase inicial do estúdio).
+        Para voltar, é só descomentar a linha abaixo; textos e opções continuam em pt.yml/en.yml. -#}
+    {# {{ choices(uid, 'investimento', f.step3.budget, f.step3.budget_opts) }} #}
     {{ select(uid, 'origem', f.step3.source, f.step3.source_opts, f, optional=True) }}
     {{ field(uid, 'detalhes', f.step3.details, f.step3.details_ph, f, type='textarea', optional=True, help=f.step3.details_help, maxlength=300) }}
     <hr class="divisor">
